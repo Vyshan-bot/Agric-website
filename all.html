@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenGrow Agriculture</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER / NAVIGATION ===== -->
+<header class="header">
+  <h1>Vyshan GreenGrow</h1>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#history">History</a>
+    <a href="#vision">Vision & Mission</a>
+    <a href="#products">Products</a>
+    <a href="#staff">Staff Portal</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <span class="menu" onclick="toggleMenu()">☰</span>
+</header>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="hero reveal">
+  <h2>Growing a Sustainable Agricultural Future</h2>
+  <p>Empowering farmers through innovation and sustainability.</p>
+  <a href="#services" class="btn">Explore Our Services</a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section reveal">
+  <h2>About Us</h2>
+  <div class="text-image">
+    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2">
+    <p>
+      GreenGrow Agriculture is committed to modern, sustainable farming.
+      We support farmers with knowledge, quality inputs, and technology
+      to improve productivity and food security.
+    </p>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="section reveal">
+  <h2>Our Services</h2>
+  <div class="services-grid">
+    <div class="service-card">🌱 Crop Production</div>
+    <div class="service-card">🚜 Farm Mechanization</div>
+    <div class="service-card">🧪 Soil Testing</div>
+    <div class="service-card">📦 Input Supply</div>
+    <div class="service-card">📊 Consultancy</div>
+    <div class="service-card">🌍 Climate-Smart Farming</div>
+  </div>
+</section>
+
+<!-- ===== HISTORY ===== -->
+<section id="history" class="section reveal">
+  <h2>Company History</h2>
+  <div class="timeline">
+    <div class="timeline-item">2018 – Company Founded</div>
+    <div class="timeline-item">2020 – Served 1,000+ Farmers</div>
+    <div class="timeline-item">2024 – Introduced Smart Irrigation</div>
+  </div>
+</section>
+
+<!-- ===== VISION & MISSION ===== -->
+<section id="vision" class="section reveal vision-mission">
+  <div class="vm-box">
+    <h3>🌍 Our Vision</h3>
+    <p>A food-secure and sustainable future.</p>
+  </div>
+  <div class="vm-box">
+    <h3>🎯 Our Mission</h3>
+    <p>Empowering farmers with modern solutions.</p>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section id="products" class="section reveal">
+  <h2>Our Products</h2>
+  <div class="product-grid">
+    <div class="product-card">
+      <h4>Hybrid Maize Seeds</h4>
+      <p>KES 3,500</p>
+    </div>
+    <div class="product-card">
+      <h4>Organic Fertilizer</h4>
+      <p>KES 2,200</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STAFF ===== -->
+<section id="staff" class="section reveal">
+  <h2>Staff Portal</h2>
+  <div class="staff-card">
+    <input type="text" placeholder="Employee ID">
+    <input type="password" placeholder="Password">
+    <button class="btn" onclick="staffLogin()">Login</button>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section reveal">
+  <h2>Contact Us</h2>
+  <form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="message" placeholder="Your Message"></textarea>
+    <button class="btn">Send Message</button>
+  </form>
+</section>
+
+<footer>© 2026 GreenGrow Agriculture</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

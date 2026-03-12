@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../React"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Agric website",
+		"liveServer.settings.port": 5501
+	}
+}
